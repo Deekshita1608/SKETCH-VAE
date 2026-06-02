@@ -127,3 +127,8 @@ Generated images are:
 1. Created from text-guided VAE inference
 2. Post-processed with CodeFormer for enhancement
 3. Returned as base64-encoded images via API
+
+## Relation to the Paper
+
+This repository is the official implementation of our paper:
+SKETCH-VAE: Semantically Keyed and Eyewitness Testimony aligned Character Headshot generation for Forensic Identification
