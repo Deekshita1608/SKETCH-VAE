@@ -127,16 +127,3 @@ Generated images are:
 1. Created from text-guided VAE inference
 2. Post-processed with CodeFormer for enhancement
 3. Returned as base64-encoded images via API
-
-## License
-
-[Add your license here]
-
-## Author
-
-[Your Name]
-
-## Acknowledgments
-
-- [CLIP](https://github.com/openai/CLIP) for text-image understanding
-- [CodeFormer](https://github.com/sczhou/CodeFormer) for image enhancement
