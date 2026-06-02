@@ -18,7 +18,10 @@ from huggingface_hub import login
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForCausalLM
 from PIL import Image
 
-login(token="Your_token_here")
+# Load HuggingFace token from environment variable
+hf_token = os.getenv("HUGGINGFACE_TOKEN")
+if hf_token:
+    login(token=hf_token)
 # ---------------------------- Device ----------------------------
 device = torch.device('mps' if torch.backends.mps.is_available() else 'cpu')
 
